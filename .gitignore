@@ -1,0 +1,7 @@
+data/raw/
+data/processed/
+node_modules/
+frontend/dist/
+__pycache__/
+.pytest_cache/
+*.zip

@@ -1,0 +1,4 @@
+# Needed only for galaxy inference locally (CPU is enough). On Colab/Kaggle torch is preinstalled.
+# Install CPU wheels:  pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
